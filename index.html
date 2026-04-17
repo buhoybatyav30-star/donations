@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Краудфандинг: Сбор на подарок девушке</title>
+    <meta name="description" content="Помогите собрать недостающую сумму на подарок мечты для моей любимой!">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <h1 class="hero-title">Маленькое чудо для важного человека ✨</h1>
+            <p class="hero-subtitle">Собираем на подарок-мечту для моей девушки. Я уже накопил большую часть суммы, но совсем немного не хватает до цели. Любая помощь будет невероятно ценной!</p>
+            
+            <div class="progress-card">
+                <div class="progress-info">
+                    <span class="collected"><span id="current-amount">0</span> ₽</span>
+                    <span class="target">из 50 000 ₽</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar">
+                        <div class="progress-glow"></div>
+                    </div>
+                </div>
+                <div class="progress-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" id="percent-value">0%</span>
+                        <span class="stat-label">Собрано</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="days-left">14</span>
+                        <span class="stat-label">Дней осталось</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">24</span>
+                        <span class="stat-label">Поддержали</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#support" class="btn btn-primary btn-large">Поддержать сейчас</a>
+        </div>
+        
+        <!-- Abstract Background Shapes -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+    </header>
+    
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&q=80&w=800" alt="Подарок">
+                <div class="about-image-overlay"></div>
+            </div>
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left;">Моя история</h2>
+                <p>Привет! Меня зовут Антон. Скоро у моей любимой девушки Марии день рождения, и я хочу сделать ей сюрприз, о котором она мечтала последние пару лет — <span class="highlight">профессиональную камеру</span> для её увлечения фотографией.</p>
+                <p>Она постоянно снимает невероятные кадры на старенький телефон, и я безумно хочу поддержать её творчество. Стоимость нужной модели с базовым объективом — около 180 000 рублей. Я копил несколько месяцев и смог отложить 130 000 рублей.</p>
+                <p>До заветной цели <span class="highlight">не хватает всего 50 000 рублей</span>, а праздник уже через 3 недели! Я работаю на двух работах, но до даты просто физически не успею собрать остаток. Буду признателен за любую посильную помощь. Если мы соберем больше — всё пойдет на дополнительный объектив или карту памяти!</p>
+                <p>Давайте вместе сделаем человека счастливым!</p>
+            </div>
+        </div>
+    </section>
+    <!-- Support Tiers Section -->
+    <section class="tiers" id="support">
+        <div class="container">
+            <h2 class="section-title">Как поддержать?</h2>
+            
+            <div class="tiers-grid">
+                <!-- Tier 1 -->
+                <div class="tier-card">
+                    <h3 class="tier-title">Чашечка кофе ☕</h3>
+                    <div class="tier-price">300 ₽</div>
+                    <p class="tier-desc">Приятный и теплый жест. Каждая сотня приближает к цели!</p>
+                    <ul class="tier-features">
+                        <li>Моя искренняя благодарность</li>
+                        <li>Упоминание в сторис 'Спасибок'</li>
+                    </ul>
+                    <a href="#requisites" class="btn btn-outline">Выбрать</a>
+                </div>
+                
+                <!-- Tier 2 -->
+                <div class="tier-card">
+                    <h3 class="tier-title">Крепкая поддержка 🤝</h3>
+                    <div class="tier-price">1 000 ₽</div>
+                    <p class="tier-desc">Серьезный вклад, который очень поможет.</p>
+                    <ul class="tier-features">
+                        <li>Личная благодарность в ЛС</li>
+                        <li>Фотография, сделанная на эту камеру, лично для вас!</li>
+                    </ul>
+                    <a href="#requisites" class="btn btn-outline">Выбрать</a>
+                </div>
+                
+                <!-- Tier 3 -->
+                <div class="tier-card" style="border-color: rgba(255, 42, 133, 0.4); transform: scale(1.02); background: rgba(25, 26, 35, 0.7);">
+                    <div style="position: absolute; top: 10px; right: -30px; background: var(--accent-gradient); font-size: 0.75rem; font-weight: bold; padding: 4px 30px; transform: rotate(45deg);">ТОП</div>
+                    <h3 class="tier-title">Магия в чистом виде 🦄</h3>
+                    <div class="tier-price">5 000 ₽</div>
+                    <p class="tier-desc">Вы — настоящий волшебник и спонсор этой вечеринки.</p>
+                    <ul class="tier-features">
+                        <li>Всё вышеперечисленное</li>
+                        <li>Бесплатная фотосессия от именинницы (по желанию)</li>
+                        <li>Печатная открытка/стикер по почте</li>
+                    </ul>
+                    <a href="#requisites" class="btn btn-primary">Выбрать</a>
+                </div>
+                
+                <!-- Custom Tier -->
+                <div class="custom-tier">
+                    <div>
+                        <h3 class="tier-title" style="margin-bottom: 8px;">Своя сумма</h3>
+                        <p class="tier-desc" style="margin-bottom: 0;">Любая поддержка имеет значение, даже 50 рублей.</p>
+                    </div>
+                    <div class="custom-tier-input-group">
+                        <a href="#requisites" class="btn btn-outline">Перевести</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Requisites Section -->
+    <section class="requisites" id="requisites">
+        <div class="container">
+            <h2 class="section-title">Реквизиты для перевода</h2>
+            <div class="req-container">
+                
+                <!-- Sberbank -->
+                <div class="req-card">
+                    <div class="req-info">
+                        <div class="req-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#21A038" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 16 16 12 12 8"></polyline><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                        </div>
+                        <div class="req-details">
+                            <p>Сбербанк (по номеру телефона)</p>
+                            <div class="req-number">+7 (999) 123-45-67</div>
+                        </div>
+                    </div>
+                    <button class="btn-copy" data-copy="+79991234567">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        Скопировать
+                    </button>
+                </div>
+                
+                <!-- Tinkoff -->
+                <div class="req-card">
+                    <div class="req-info">
+                        <div class="req-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFDD2D" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <div class="req-details">
+                            <p>Т-Банк / Тинькофф (Карта)</p>
+                            <div class="req-number">5536 9138 2211 4455</div>
+                        </div>
+                    </div>
+                    <button class="btn-copy" data-copy="5536913822114455">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        Скопировать
+                    </button>
+                </div>
+                
+                <!-- Crypto -->
+                <div class="req-card">
+                    <div class="req-info">
+                        <div class="req-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F7931A" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 8h6a3 3 0 0 1 0 6H8"></path><path d="M8 14h6a3 3 0 0 1 0 6H8"></path><line x1="10" y1="8" x2="10" y2="20"></line><line x1="14" y1="8" x2="14" y2="20"></line></svg>
+                        </div>
+                        <div class="req-details">
+                            <p>USDT (TRC20)</p>
+                            <div class="req-number">TJ7vK...9fLxW</div>
+                        </div>
+                    </div>
+                    <button class="btn-copy" data-copy="TJ7vK289fLxWx">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        Скопировать
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" class="social-btn" aria-label="Telegram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </a>
+                <a href="#" class="social-btn" aria-label="VK">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9V7a2 2 0 0 1 2-2h1V3.5a13.3 13.3 0 0 0-3.3-.2C7 3.7 5.5 5.5 5.5 8V9H3v3h2.5v9h3v-9h2.8l.4-3h-3.2z"></path></svg>
+                </a>
+                <a href="#" class="social-btn" aria-label="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+            </div>
+            <p class="footer-text">© 2026 Сбор на мечту. Все отчеты будут опубликованы в моих соцсетях. Спасибо за вашу доброту! ❤️</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
